@@ -1,0 +1,7 @@
+{
+  "name": "Smart Meeting Translator",
+  "description": "An enterprise-grade meeting assistant by Mr Naing Lin Oo that provides real-time transcription, translation (supporting English, Russian, Chinese, and Burmese), structured meeting notes, contract analysis, and professional reports.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
